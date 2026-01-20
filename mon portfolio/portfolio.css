@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    padding: 1rem 0;
+    color: #fff;
+}
+
+nav {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 1.8rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fae042;
+}
+.me {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.me h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.me .highlight {
+    color: #fa5252;
+}
+
+.me p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.btn {
+    padding: 0.8rem 2rem;
+    background: #fff;
+    color: #004aad;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #004aad;
+    color: #fff;
+}
+
+
+#about {
+    width: 90%;
+    max-width: 900px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 2rem;
+    color: #004aad;
+    margin-bottom: 1rem;
+}
+
+#about p {
+    font-size: 1rem;
+    color: #444;
+}
+
+#projects h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 2rem;
+    color: #004aad;
+    margin-bottom: 1.5rem;
+}
+
+.projects-grid {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    background: #fff;
+    padding: 1.4rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.project-card h4,
+.project-card h5,
+.project-card h6 {
+    color: #004aad;
+    margin-bottom: 0.7rem;
+}
+
+.project-card p {
+    color: #555;
+}
+
+#contact {
+    width: 90%;
+    max-width: 700px;
+    margin: 3rem auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input, textarea {
+    padding: 0.9rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button {
+    padding: 0.9rem;
+    border: none;
+    background: #004aad;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #fa5252;
+}
+
+.footer {
+    text-align: center;
+    padding: 1.2rem 0;
+    background: #004aad;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .me h2 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin: 0.5rem 0;
+    }
+}
